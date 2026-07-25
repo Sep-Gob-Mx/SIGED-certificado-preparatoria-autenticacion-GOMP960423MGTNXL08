@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GOMP960423MGTNXL08
+GOMP960423MGTNXL08
